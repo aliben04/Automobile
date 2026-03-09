@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "108668603477",
+    "project_id": "automobile-b0db7",
+    "storage_bucket": "automobile-b0db7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:108668603477:android:0c645ea164b148201fd8dc",
+        "android_client_info": {
+          "package_name": "com.example.automobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjD48u1oyARg1WEkYdD0TID70-C3lnKPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
